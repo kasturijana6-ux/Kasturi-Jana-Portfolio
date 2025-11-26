@@ -1,0 +1,1541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kasturi Jana - Fashion Designer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+
+        .section-title h2,
+        .philosophy-content h2,
+        .education-section h3,
+        .languages-section h3,
+        .software-section h2,
+        .social-title {
+            color: var(--dark-green) !important;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-pink: #E63B91;
+            --dark-green: #2D5F5D;
+            --light-bg: #F8F8F8;
+            --white: #FFFFFF;
+            --dark-text: #1A1A1A;
+            --gray-text: #666666;
+            --light-gray: #EEEEEE;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--light-bg);
+            color: var(--dark-text);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: var(--white);
+            padding: 1.5rem 3%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-pink);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 3rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark-text);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-pink);
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .btn-download {
+            background: var(--primary-pink);
+            color: var(--white);
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .btn-download:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(230, 59, 145, 0.3);
+        }
+
+        .btn-call {
+            background: transparent;
+            border: 2px solid var(--dark-text);
+            color: var(--dark-text);
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s;
+        }
+
+        .btn-call:hover {
+            background: var(--dark-text);
+            color: var(--white);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 50px 5% 100px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            min-height: 100vh;
+            gap: 5rem;
+        }
+
+        .profile-placeholder img {
+            margin-top: 0px;
+        }
+
+
+        .hero-content {
+            flex: 1;
+            max-width: 600px;
+        }
+
+        .hero-content h3 {
+            font-size: 1.2rem;
+            font-weight: 400;
+            color: var(--gray-text);
+            margin-bottom: 1rem;
+        }
+
+        .hero-content h1 {
+            font-size: 4.5rem;
+            font-weight: 600; /* change to 400 for even lighter text */
+             color: var(--dark-green);
+             margin-bottom: 1rem;
+             line-height: 1.1;
+         }
+
+        .hero-content h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-pink);
+            margin-bottom: 2rem;
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            color: var(--gray-text);
+            line-height: 1.8;
+            margin-bottom: 2.5rem;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .btn-hire {
+            background: var(--primary-pink);
+            color: var(--white);
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .btn-hire:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(230, 59, 145, 0.4);
+        }
+
+        .btn-portfolio {
+            background: transparent;
+            border: 2px solid var(--dark-text);
+            color: var(--dark-text);
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s;
+        }
+
+        .btn-portfolio:hover {
+            background: var(--dark-text);
+            color: var(--white);
+        }
+
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .profile-circle {
+            width: 420px;
+            height: 500px;
+            position: relative;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            margin-top: -50px;
+        }
+
+        .profile-circle::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 120%;
+            height: 80%;
+            background: radial-gradient(ellipse at center bottom, 
+                rgba(230, 59, 145, 0.35) 0%,
+                rgba(255, 182, 193, 0.28) 25%,
+                rgba(255, 192, 203, 0.18) 50%,
+                rgba(255, 182, 193, 0.10) 75%,
+                transparent 100%);
+            filter: blur(40px);
+            z-index: 0;
+            border-radius: 50%;
+        }
+
+        .profile-circle::after {
+            content: '';
+            position: absolute;
+            bottom: -50px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100%;
+            height: 60%;
+            background: radial-gradient(ellipse at center, 
+                rgba(255, 192, 224, 0.35) 0%,
+                rgba(255, 182, 193, 0.28) 30%,
+                rgba(230, 59, 145, 0.15) 60%,
+                transparent 100%);
+            filter: blur(60px);
+            z-index: 0;
+            border-radius: 50%;
+        }
+
+        .profile-placeholder {
+            width: 100%;
+            height: 100%;
+            background: transparent;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .profile-placeholder img {
+            width: auto;
+            height: 100%;
+            max-width: 100%;
+            object-fit: contain;
+            object-position: center bottom;
+            display: block;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Software Section */
+        .software-section {
+            padding: 100px 5%;
+            background: var(--white);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        .section-title h2 {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--dark-text);
+            margin-bottom: 0.5rem;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--gray-text);
+            font-size: 1.1rem;
+            margin-bottom: 4rem;
+        }
+
+        .software-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .software-card {
+            background: var(--light-bg);
+            padding: 3rem 2rem;
+            border-radius: 16px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .software-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+        }
+
+        .software-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-pink), #FF5BAE);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 2rem;
+            font-size: 2rem;
+            color: var(--white);
+            font-weight: 700;
+        }
+
+        .software-card h3 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--dark-text);
+            margin-bottom: 1.5rem;
+        }
+
+        .software-card p {
+            color: var(--gray-text);
+            line-height: 1.8;
+        }
+
+        /* Philosophy Section */
+        .philosophy-section {
+            padding: 100px 5%;
+            background: var(--light-bg);
+        }
+
+        .philosophy-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: start;
+        }
+
+        .philosophy-content h2 {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--dark-text);
+            margin-bottom: 2rem;
+        }
+
+        .philosophy-quote {
+            font-size: 1.1rem;
+            color: var(--gray-text);
+            line-height: 1.9;
+            font-style: italic;
+            margin-bottom: 3rem;
+        }
+
+        .skill-bar {
+            margin-bottom: 2rem;
+        }
+
+        .skill-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+        }
+
+        .skill-name {
+            font-weight: 600;
+            color: var(--dark-text);
+        }
+
+        .skill-percentage {
+            font-weight: 600;
+            color: var(--gray-text);
+        }
+
+        .skill-progress {
+            width: 100%;
+            height: 8px;
+            background: var(--light-gray);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .logo-circle {
+            width: 50px;
+            height: 50px;
+            background: var(--primary-pink);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
+
+
+        .skill-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary-pink), #FF5BAE);
+            border-radius: 10px;
+            transition: width 1s ease;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+        }
+
+        .stat-card {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: var(--primary-pink);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            color: var(--gray-text);
+            font-weight: 500;
+        }
+
+        /* Education Section */
+        .education-section {
+            margin-top: 3rem;
+        }
+
+        .education-section h3 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--dark-text);
+            margin-bottom: 1.5rem;
+        }
+
+        .education-item {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin-bottom: 1rem;
+            border-left: 4px solid var(--primary-pink);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .education-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .education-degree {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--dark-text);
+            margin-bottom: 0.3rem;
+        }
+
+        .education-school {
+            font-size: 0.95rem;
+            color: var(--gray-text);
+            margin-bottom: 0.3rem;
+        }
+
+        .education-year {
+            font-size: 0.9rem;
+            color: var(--primary-pink);
+            font-weight: 600;
+        }
+
+        /* Languages Section */
+        .languages-section {
+            margin-top: 2.5rem;
+        }
+
+        .languages-section h3 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--dark-text);
+            margin-bottom: 1.5rem;
+        }
+
+        .language-tags {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .language-tag {
+            background: linear-gradient(135deg, var(--primary-pink), #FF5BAE);
+            color: var(--white);
+            padding: 0.8rem 1.8rem;
+            border-radius: 25px;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: default;
+        }
+
+        .language-tag:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(230, 59, 145, 0.4);
+        }
+
+        /* Projects Section */
+        .projects-section {
+            padding: 100px 5%;
+            background: var(--white);
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+
+        .project-card {
+            background: var(--light-bg);
+            border-radius: 16px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+
+        .project-image {
+            width: 100%;
+            height: 350px;
+            background: linear-gradient(135deg, #FFE5F1, #FFC2E0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .project-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .project-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(230, 59, 145, 0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .project-card:hover .project-overlay {
+            opacity: 1;
+        }
+
+        .view-project-btn {
+            background: var(--white);
+            color: var(--primary-pink);
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            pointer-events: none;
+        }
+
+        .project-info {
+            padding: 1.5rem;
+        }
+
+        .project-category {
+            font-size: 0.9rem;
+            color: var(--gray-text);
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .project-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--dark-text);
+        }
+
+        /* Lightbox Gallery */
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.95);
+            z-index: 9999;
+            display: none;
+            overflow-y: auto;                  /* FIX: lightbox scrolls properly */
+            -webkit-overflow-scrolling: touch; /* smooth scroll for phones */
+            padding: 30px 2rem 20px;         /* ensures the top scrolls fully to close btn */
+        }
+
+
+        
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .lightbox-content {
+            max-width: 1400px;
+            width: 100%;
+            margin: 0 auto;
+            position: relative;
+            padding: 2rem 2rem;
+            overflow: visible;  /* FIX */
+        }
+
+
+        .lightbox-close {
+            position: fixed;
+            top: 2rem;
+            right: 2rem;
+            width: 50px;
+            height: 50px;
+            background: var(--white);
+            color: var(--dark-text);
+            border: none;
+            border-radius: 50%;
+            font-size: 2rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+            z-index: 10000;
+        }
+
+        .lightbox-close:hover {
+            background: var(--primary-pink);
+            color: var(--white);
+            transform: rotate(90deg);
+        }
+
+        .lightbox-title {
+            color: var(--white);
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 3rem;
+            font-weight: 700;
+        }
+
+        .lightbox-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+        }
+
+        .lightbox-item {
+            background: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+        }
+
+        .lightbox-item:hover {
+            transform: scale(1.02);
+        }
+
+        .lightbox-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: contain;
+        }
+
+        /* Experience Section */
+        .experience-section {
+            padding: 100px 5%;
+            background: var(--light-bg);
+        }
+
+        .experience-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 3rem;
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+
+        .experience-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 16px;
+            border-left: 4px solid var(--primary-pink);
+            position: relative;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .experience-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .company-badge {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary-pink), #FF5BAE);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            color: var(--white);
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .company-name {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--dark-text);
+            margin-bottom: 0.5rem;
+        }
+
+        .position-title {
+            color: var(--gray-text);
+            margin-bottom: 1.5rem;
+            font-size: 1rem;
+        }
+
+        .rating {
+            display: flex;
+            gap: 0.3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .star {
+            color: var(--primary-pink);
+            font-size: 1.2rem;
+        }
+
+        .testimonial {
+            color: var(--gray-text);
+            line-height: 1.8;
+            font-style: italic;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            padding: 100px 5%;
+            background: var(--white);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+            max-width: 1400px;
+            margin: 0 auto 4rem;
+        }
+
+        .contact-card {
+            background: var(--light-bg);
+            padding: 3rem 2rem;
+            border-radius: 16px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .contact-icon {
+            width: 70px;
+            height: 70px;
+            background: rgba(230, 59, 145, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+        }
+
+        .contact-icon svg {
+            width: 30px;
+            height: 30px;
+            fill: var(--primary-pink);
+        }
+
+        .contact-label {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--dark-text);
+            margin-bottom: 1rem;
+        }
+
+        .fashion-script {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3.2rem;
+            font-weight: 400;
+            letter-spacing: 1px;
+        }
+
+
+
+        .contact-info {
+            color: var(--gray-text);
+            font-size: 1rem;
+        }
+
+        .social-section {
+            text-align: center;
+        }
+
+        .social-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--dark-text);
+            margin-bottom: 2rem;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+
+        .social-link {
+            width: 50px;
+            height: 50px;
+            border: 2px solid var(--dark-text);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: var(--dark-text);
+            transition: all 0.3s;
+        }
+
+        .social-link:hover {
+            background: var(--primary-pink);
+            border-color: var(--primary-pink);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+
+        .hero-content h2.moontime {
+            margin-top: 4rem !important;    /* reduce space above Fashion Designer */
+            margin-bottom: 0.2rem !important;   /* reduce space below Fashion Designer */
+        }
+
+        .hero-content h1 {
+            margin-top: 0 !important;           /* remove extra top margin above Kasturi Jana */
+        }
+
+        .thumb-zoomout {
+            object-fit: cover;
+            transform: scale(1);     /* 80% size */
+            transform-origin: center;
+        }
+        
+        h2.moontime {
+            font-family: 'Moontime', cursive;
+            font-size: 5rem;         /* bigger on large screens */
+            font-weight: 400;          /* a bit stronger to sit with the name */
+            letter-spacing: 2px;       /* subtle spaced lettering */
+            line-height: 1;  
+            transform: rotate(-4deg);   /* tilt left */
+            display: inline-block;      /* required for rotation */          /* tighter for a clean look */
+        }
+        
+        /* responsive tweaks for the "Fashion Designer" text */
+        @media (max-width: 1024px) {
+            .moontime { font-size: 3.6rem; letter-spacing: 1.5px; }
+        }
+
+        @media (max-width: 768px) {
+            .moontime { font-size: 2.4rem; letter-spacing: 1px; }
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark-text);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem;
+        }
+
+        h1, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif !important;
+            font-weight: 100;
+            letter-spacing: 0;
+        }
+
+
+        @font-face {
+            font-family: 'Moontime';
+            src: url('font/MoonTime-Regular.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-content {
+                max-width: 100%;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .philosophy-container {
+                grid-template-columns: 1fr;
+            }
+
+            .projects-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero-content h1 {
+                font-size: 3rem;
+            }
+
+            .hero-content h2 {
+                font-size: 2rem;
+            }
+
+            .profile-circle {
+                width: 350px;
+                height: 450px;
+            }
+
+            .section-title h2 {
+                font-size: 2rem;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .experience-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo-circle">KJ</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#services">Softwares</a></li>
+            <li><a href="#experience">Work Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+        </ul>
+        <div class="nav-buttons">
+            <a href="Kas (7).pdf" class="btn-download">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 15L8 11H11V3H13V11H16L12 15Z" fill="white"/>
+                    <path d="M20 18H4V11H2V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V11H20V18Z" fill="white"/>
+                </svg>
+                Download CV
+            </a>
+            <a href="#contact" class="btn-call">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <path d="M20.01 15.38C18.78 15.38 17.59 15.18 16.48 14.82C16.13 14.7 15.74 14.79 15.47 15.06L13.9 17.03C11.07 15.68 8.42 13.13 7.01 10.2L8.96 8.54C9.23 8.26 9.31 7.87 9.2 7.52C8.83 6.41 8.64 5.22 8.64 3.99C8.64 3.45 8.19 3 7.65 3H4.19C3.65 3 3 3.24 3 3.99C3 13.28 10.73 21 20.01 21C20.72 21 21 20.37 21 19.82V16.37C21 15.83 20.55 15.38 20.01 15.38Z" fill="currentColor"/>
+                </svg>
+                Contact Me
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2 class="moontime">Fashion Designer</h2>
+            <h1 class="Poppins">KASTURI JANA</h1>
+            <p>I’m Kasturi Jana, a fashion designer and visual storyteller, graduated from NIFT Mumbai, Class of 2026. My work blends thoughtful design with emotional narrative drawing inspiration from nature, culture, and human experiences. I believe fashion is a medium of connection, expression, and purpose, and I strive to create garments that are not only visually striking but meaningful and wearable.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-hire">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <path d="M20 6L9 17L4 12" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Hire Me
+                </a>
+                <a href="#projects" class="btn-portfolio">
+                    View Portfolio
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="profile-circle">
+                <div class="profile-placeholder">
+                    <img src="Untitled (12 x 12 in).png" alt="Kasturi Jana">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About/Philosophy Section -->
+    <section id="about" class="philosophy-section">
+        <div class="philosophy-container">
+            <div class="philosophy-content">
+                <h2>My Design Philosophy</h2>
+                <p class="philosophy-quote">"I see design as a way to express emotions through form, texture, and detail. My work explores the balance between structure and fluidity, allowing materials to tell stories inspired by people, culture, and everyday experiences. I believe design should go beyond aesthetics — it should evoke feeling, empower individuality, and create a sense of purpose."</p>
+                
+                <div class="skill-bar">
+                    <div class="skill-header">
+                        <span class="skill-name">Fashion Illustration</span>
+                        <span class="skill-percentage">100%</span>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="skill-fill" style="width: 100%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-bar">
+                    <div class="skill-header">
+                        <span class="skill-name">Graphic Designing</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="skill-fill" style="width: 80%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-bar">
+                    <div class="skill-header">
+                        <span class="skill-name">Print Design</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="skill-fill" style="width: 80%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-bar">
+                    <div class="skill-header">
+                        <span class="skill-name">Trend Forecasting</span>
+                        <span class="skill-percentage">60%</span>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="skill-fill" style="width: 60%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">Internships</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">2026</div>
+                    <div class="stat-label">NIFT Graduate</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">Software Tools</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">Languages</div>
+                </div>
+            </div>
+
+            <div class="education-section">
+                <h3>Education</h3>
+                <div class="education-item">
+                    <div class="education-degree">BDes (Fashion Design)</div>
+                    <div class="education-school">NIFT, Mumbai</div>
+                    <div class="education-year">2026</div>
+                </div>
+                <div class="education-item">
+                    <div class="education-degree">TSBIE</div>
+                    <div class="education-school">FIITJEE Junior College, Hyderabad</div>
+                    <div class="education-year">2022</div>
+                </div>
+                <div class="education-item">
+                    <div class="education-degree">AISSE</div>
+                    <div class="education-school">BPDAV School, Hyderabad</div>
+                    <div class="education-year">2020</div>
+                </div>
+            </div>
+
+            <div class="languages-section">
+                <h3>Languages</h3>
+                <div class="language-tags">
+                    <span class="language-tag">Hindi</span>
+                    <span class="language-tag">English</span>
+                    <span class="language-tag">Bengali</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services/Software Section -->
+    <section id="services" class="software-section">
+        <div class="section-title">
+            <h2>Softwares</h2>
+        </div>
+        <p class="section-subtitle">Professional design tools and software proficiency</p>
+        <div class="software-grid">
+            <div class="software-card">
+                <div class="software-icon">Ai</div>
+                <h3>Adobe Illustrator</h3>
+                <p>Creating precise fashion illustrations, technical flats, and vector-based design work for collections and presentations.</p>
+            </div>
+            <div class="software-card">
+                <div class="software-icon">Ps</div>
+                <h3>Adobe Photoshop</h3>
+                <p>Digital rendering, mood boards, print design, and photo editing for fashion portfolios and marketing materials.</p>
+            </div>
+            <div class="software-card">
+                <div class="software-icon">CLO</div>
+                <h3>CLO 3D</h3>
+                <p>3D garment visualization and virtual prototyping for accurate fit assessment and realistic fabric simulation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section">
+        <div class="section-title">
+            <h2>Work Experience</h2>
+        </div>
+        <p class="section-subtitle">Experience from internships at leading fashion brands</p>
+        <div class="experience-grid">
+            <div class="experience-card">
+                <div class="company-badge">1</div>
+                <div class="company-name">Marsil Embroideries</div>
+                <div class="position-title">Fashion Design Internship</div>
+                <p class="testimonial"><strong>March 2025 - April 2025</strong></p>
+                <p class="testimonial">At Marsil Embroideries, I assisted the design team in developing embroidery concepts by creating sketches, preparing artworks, selecting materials, and coordinating with karigars during sampling. I contributed to mood boards, colour palettes, and design revisions while gaining hands-on experience in surface embellishment techniques and production feasibility.</p>
+            </div>
+
+            <div class="experience-card">
+                <div class="company-badge">2</div>
+                <div class="company-name">Whimsical By Shica</div>
+                <div class="position-title">Fashion Design Internship</div>
+                <p class="testimonial"><strong>June 2025 - August 2025</strong></p>
+                <p class="testimonial">At Whimsical by Shica, I supported the design team in developing contemporary womenswear by researching trends, creating design sketches, assisting in fabric and trim selection, and helping with sample development. I worked closely on styling, fittings, and collection coordination, gaining strong exposure to the brand’s playful yet refined design language.</p>
+            </div>
+
+            <div class="experience-card">
+                <div class="company-badge">3</div>
+                <div class="company-name">Jaya Rathore - Bridal Asia</div>
+                <div class="position-title">Sales Internship</div>
+                <p class="testimonial"><strong>Feb 2025</strong></p>
+                <p class="testimonial">At Bridal Asia, I supported the Jaya Rathore team by assisting clients with product information, showcasing bridal ensembles, and helping them choose pieces based on their style and requirements. I managed trial rooms, coordinated with the design team for customisation queries, and ensured smooth sales support throughout the event while maintaining a premium customer experience.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="section-title">
+            <h2>Latest Projects</h2>
+        </div>
+        <p class="section-subtitle">Explore my recent fashion design projects and creative collections</p>
+        <div class="projects-grid">
+            <div class="project-card" onclick="openGallery('project1')">
+                <div class="project-image">
+                    <img src="IMG_3794.jpeg">
+                    <div class="project-overlay">
+                        <span class="view-project-btn">View Project</span>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Project 1</div>
+                    <div class="project-title">Industry Internship</div>
+                </div>
+            </div>
+
+            <div class="project-card" onclick="openGallery('project2')">
+                <div class="project-image">
+                    <img src="IMG_3797.jpeg">
+                    <div class="project-overlay">
+                        <span class="view-project-btn">View Project</span>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Project 2</div>
+                    <div class="project-title">Raymond Menswear Jacket</div>
+                </div>
+            </div>
+
+            <div class="project-card" onclick="openGallery('project3')">
+                <div class="project-image">
+                    <img src="IMG_3791.jpeg">
+                    <div class="project-overlay">
+                        <span class="view-project-btn">View Project</span>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Project 3</div>
+                    <div class="project-title">Womenswear Resortwear</div>
+                </div>
+            </div>
+
+            <div class="project-card" onclick="openGallery('project4')">
+                <div class="project-image">
+                    <img src="IMG_3795.jpeg">
+                    <div class="project-overlay">
+                        <span class="view-project-btn">View Project</span>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Project 4</div>
+                    <div class="project-title">Corset</div>
+                </div>
+            </div>
+
+            <div class="project-card" onclick="openGallery('project5')">
+                <div class="project-image">
+                    <img src="Untitled design (1).png" class="thumb-zoomout">
+                    <div class="project-overlay">
+                        <span class="view-project-btn">View Project</span>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Project 5</div>
+                    <div class="project-title">Women's Indianwear</div>
+                </div>
+            </div>
+
+            <div class="project-card" onclick="openGallery('project6')">
+                <div class="project-image">
+                    <img src="kidswear.png">
+                    <div class="project-overlay">
+                        <span class="view-project-btn">View Project</span>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <div class="project-category">Project 6</div>
+                    <div class="project-title">Hopscotch Kidswear</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Gallery -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+        <div class="lightbox-content">
+            <h2 class="lightbox-title" id="lightbox-title"></h2>
+            <div class="lightbox-grid" id="lightbox-grid"></div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-title">
+            <h2>Let's Work Together</h2>
+        </div>
+        <p class="section-subtitle">Have a project in mind? I'd love to hear from you. Let's create something beautiful together.</p>
+        
+        <div class="contact-grid">
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M20.01 15.38C18.78 15.38 17.59 15.18 16.48 14.82C16.13 14.7 15.74 14.79 15.47 15.06L13.9 17.03C11.07 15.68 8.42 13.13 7.01 10.2L8.96 8.54C9.23 8.26 9.31 7.87 9.2 7.52C8.83 6.41 8.64 5.22 8.64 3.99C8.64 3.45 8.19 3 7.65 3H4.19C3.65 3 3 3.24 3 3.99C3 13.28 10.73 21 20.01 21C20.72 21 21 20.37 21 19.82V16.37C21 15.83 20.55 15.38 20.01 15.38Z" fill="currentColor"/>
+                    </svg>
+                </div>
+                <div class="contact-label">Phone</div>
+                <div class="contact-info">+91-7680942637</div>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M20 4H4C2.9 4 2.01 4.9 2.01 6L2 18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z" fill="currentColor"/>
+                    </svg>
+                </div>
+                <div class="contact-label">Email</div>
+                <div class="contact-info"><a href="mailto:kasturi.jana@nift.ac.in">kasturi.jana@nift.ac.in</a></div>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z" fill="currentColor"/>
+                    </svg>
+                </div>
+                <div class="contact-label">Location</div>
+                <div class="contact-info">Sector 4, Kharghar, Navi Mumbai</div>
+            </div>
+        </div>
+
+        <div class="social-section">
+            <h3 class="social-title">Follow Me</h3>
+            <div class="social-links">
+                <a href="https://www.instagram.com/k.a.s.turi?igsh=MTlhaXBseTNycjFrbg%3D%3D&utm_source=qr" class="social-link" title="Instagram">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/kasturi-jana-579778354?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-link" title="LinkedIn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Kasturi Jana. All rights reserved.</p>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // Smooth scroll offset for fixed nav
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offset = 80;
+                    const targetPosition = target.offsetTop - offset;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Animate skill bars on scroll
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+
+        document.querySelectorAll('.skill-bar, .stat-card, .project-card, .experience-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'all 0.6s ease-out';
+            observer.observe(el);
+        });
+
+        // Project Gallery Data
+        const projectGalleries = {
+            project1: {
+                title: 'Industry Internship Project ',
+                images: [
+                    'Portfolio2025-Kasturi-7.png',
+                    'Portfolio2025-Kasturi-8.png',
+                    'Portfolio2025-Kasturi-9.png',
+                    'Portfolio2025-Kasturi-10.png',
+                    'Portfolio2025-Kasturi-11.png',
+                    'Portfolio2025-Kasturi-12.png',
+                    'Portfolio2025-Kasturi-13.png',
+                    'Portfolio2025-Kasturi-14.png',
+                ]
+            },
+            project2: {
+                title: 'Raymond Menswear Jacket',
+                images: [
+                    'Portfolio2025-Kasturi-17.png',
+                    'Portfolio2025-Kasturi-18.png',
+                    'Portfolio2025-Kasturi-19.png',
+                    'Portfolio2025-Kasturi-20.png',
+                ]
+            },
+            project3: {
+                title: 'Womenswear Resortwear',
+                images: [
+                    'Portfolio2025-Kasturi-30.png',
+                    'Portfolio2025-Kasturi-31.png',
+                    'Portfolio2025-Kasturi-32.png',
+                    'Portfolio2025-Kasturi-33.png',
+                    'Portfolio2025-Kasturi-34.png',
+                    'Portfolio2025-Kasturi-35.png',
+                ]
+            },
+            project4: {
+                title: 'Corset',
+                images: [
+                    'Portfolio2025-Kasturi-37.png',
+                    'Portfolio2025-Kasturi-38.png',
+                    'Portfolio2025-Kasturi-39.png',
+                    'Portfolio2025-Kasturi-40.png',
+                    'Portfolio2025-Kasturi-41.png',
+                ]
+            },
+            project5: {
+                title: "Women's Indianwear",
+                images: [
+                    'Portfolio2025-Kasturi-48.png',
+                    'Portfolio2025-Kasturi-49.png',
+                    'Portfolio2025-Kasturi-50.png',
+                ]
+            },
+            project6: {
+                title: 'Hopscotch Kidswear',
+                images: [
+                    'Add a heading - 1.png',
+                    'Add a heading - 2.png',
+                    'Add a heading - 3.png',
+                    'Add a heading - 4.png',
+                    'Add a heading - 5.png',
+                    'Add a heading - Te.png',
+                    'Add a heading - 7.png',
+                    'Add a heading - 8.png',
+                ]
+            }
+        };
+
+        // Open Gallery
+        function openGallery(projectId) {
+            const project = projectGalleries[projectId];
+            if (!project) return;
+
+            const lightbox = document.getElementById('lightbox');
+            const lightboxTitle = document.getElementById('lightbox-title');
+            const lightboxGrid = document.getElementById('lightbox-grid');
+
+            // Set title
+            lightboxTitle.textContent = project.title;
+
+            // Clear and populate grid
+            lightboxGrid.innerHTML = '';
+            project.images.forEach(image => {
+                const item = document.createElement('div');
+                item.className = 'lightbox-item';
+                item.innerHTML = `<img src="${image}" alt="${project.title}">`;
+                lightboxGrid.appendChild(item);
+            });
+
+            // Show lightbox
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Close Lightbox
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close on click outside
+        document.getElementById('lightbox').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeLightbox();
+            }
+        });
+
+        // Close on ESC key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeLightbox();
+            }
+        });
+    </script>
+</body>
+</html>
